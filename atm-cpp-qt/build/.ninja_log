@@ -1,0 +1,20 @@
+# ninja log v7
+20	9261	8096961409617259	atm_simulator_autogen/timestamp	be4eccfdf12a137d
+20	9261	8096961409617259	atm_simulator_autogen/mocs_compilation.cpp	be4eccfdf12a137d
+20	9261	8096961409617259	C:/Users/admin/Downloads/atm-simulator-cpp-qt/atm-cpp-qt/build/atm_simulator_autogen/timestamp	be4eccfdf12a137d
+20	9261	8096961409617259	C:/Users/admin/Downloads/atm-simulator-cpp-qt/atm-cpp-qt/build/atm_simulator_autogen/mocs_compilation.cpp	be4eccfdf12a137d
+9290	16017	8096961410856514	CMakeFiles/atm_simulator.dir/src/Conn.cpp.obj	6eff5b868290c430
+9279	16344	8096961410736582	CMakeFiles/atm_simulator.dir/src/main.cpp.obj	1655b5efa4102484
+9271	16940	8096961410666628	CMakeFiles/atm_simulator.dir/atm_simulator_autogen/mocs_compilation.cpp.obj	9235afd44c8eb8b1
+9303	16995	8096961411006437	CMakeFiles/atm_simulator.dir/src/Login.cpp.obj	ac359872b4936d52
+9336	17125	8096961411406199	CMakeFiles/atm_simulator.dir/src/Signup2.cpp.obj	6dd9eb9514bd2d06
+9318	19292	8096961411196322	CMakeFiles/atm_simulator.dir/src/Signup.cpp.obj	9be1b8f57bd4f6cb
+17141	23367	8096961489371940	CMakeFiles/atm_simulator.dir/src/BalanceEnquiry.cpp.obj	d4cb7992432babca
+16971	23415	8096961487732885	CMakeFiles/atm_simulator.dir/src/Deposit.cpp.obj	925cec39cdcab528
+16382	23457	8096961481906221	CMakeFiles/atm_simulator.dir/src/AtmMenu.cpp.obj	19a01484d0e5878c
+17019	23565	8096961488312556	CMakeFiles/atm_simulator.dir/src/Withdrawl.cpp.obj	9a1190bc1e0ea59e
+16044	23907	8096961478738024	CMakeFiles/atm_simulator.dir/src/Signup3.cpp.obj	ec6346d047d47a09
+19303	25429	8096961511184572	CMakeFiles/atm_simulator.dir/src/MiniStatement.cpp.obj	a9165305075b5986
+23416	27051	8096961552221116	CMakeFiles/atm_simulator.dir/src/Pin.cpp.obj	2a877069d2813758
+23373	27077	8096961551821334	CMakeFiles/atm_simulator.dir/src/FastCash.cpp.obj	e799caf02e10a168
+27078	27581	8096961588740215	atm_simulator.exe	b5fc263a5de8334e
