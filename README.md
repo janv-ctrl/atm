@@ -8,17 +8,17 @@ The project is a **C++/Qt port of an ATM Simulator**, with Qt Widgets used for t
 
 ## ✨ Features
 
-* 🔐 User login using card number and PIN
-* 📝 Multi-step account registration
-* 💰 Cash deposit
-* 💸 Cash withdrawal
-* 💳 Fast cash
-* 💵 Balance enquiry
-* 📄 Mini statement
-* 🔑 PIN change
-* 🗄️ Persistent local database using SQLite
-* 🖥️ Desktop GUI using Qt Widgets
-* 🧩 Modular C++ source structure
+*  User login using card number and PIN
+*  Multi-step account registration
+*  Cash deposit
+*  Cash withdrawal
+*  Fast cash
+*  Balance enquiry
+*  Mini statement
+*  PIN change
+*  Persistent local database using SQLite
+*  Desktop GUI using Qt Widgets
+*  Modular C++ source structure
 
 ---
 
@@ -404,7 +404,3 @@ Potential improvements include:
 C++ | Qt | SQLite | CMake
 
 ---
-
-## 📄 License
-
-This project is intended for educational and demonstration purposes.
