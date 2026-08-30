@@ -2,7 +2,7 @@
 
 A desktop-based **ATM Simulator** built using **C++17, Qt5, and SQLite**. The project provides a graphical interface that simulates common ATM operations such as account creation, login, deposits, withdrawals, balance enquiry, mini statements, fast cash, and PIN management.
 
-The project is a **C++/Qt port of an ATM Simulator originally implemented using Java Swing**, with Qt Widgets used for the graphical interface and SQLite used instead of MySQL for database storage.
+The project is a **C++/Qt port of an ATM Simulator**, with Qt Widgets used for the graphical interface and SQLite used for database storage.
 
 ---
 
